@@ -107,6 +107,7 @@ p { margin: 0; }
 .boton:disabled { opacity: 0.5; cursor: default; }
 .boton.primario { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
 .boton.ancho { width: 100%; }
+a.boton { color: inherit; text-decoration: none; }
 .boton svg { width: 16px; height: 16px; }
 
 /* ---------- Aplicación ---------- */
