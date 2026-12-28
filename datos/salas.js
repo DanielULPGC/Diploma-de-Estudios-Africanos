@@ -9,6 +9,7 @@
 window.SH = window.SH || {};
 
 window.SH.creditos = {
+  autoria: "Autoría: Dr. Daniel Becerra Romero. Facultad de Ciencias de la Educación · Universidad de Las Palmas de Gran Canaria.",
   linea: "Contenido de redacción propia, con bibliografía en cada sala. Inspirado en la exposición «Being Human. The Beginnings of Our Culture» (Archäologisches Museum Frankfurt, 2021-2022) y en su volumen de acompañamiento (Giemsch y Haidle, 2022).",
   novedades: "La investigación de 2023-2026 se identificó en buena parte a partir de las reseñas del blog Nutcracker Man (Roberto Sáez, https://nutcrackerman.com/); las referencias se han cotejado en Crossref."
 };

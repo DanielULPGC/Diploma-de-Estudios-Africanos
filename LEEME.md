@@ -1,5 +1,7 @@
 # Ser humanos · museo 3D de los comienzos de la cultura
 
+**Autoría:** Dr. Daniel Becerra Romero. Facultad de Ciencias de la Educación · Universidad de Las Palmas de Gran Canaria.
+
 Recurso docente sobre los comienzos de la cultura humana, con contenido de redacción propia y bibliografía en cada sala y ficha. Inspirado en la exposición «Being Human. The Beginnings of Our Culture» (Archäologisches Museum Frankfurt, 2021-2022) y en su volumen de acompañamiento: Giemsch, L. y Haidle, M. N. (Eds.). (2022). Nünnerich-Asmus. ISBN 978-3-96176-193-7.
 
 ## Estructura
