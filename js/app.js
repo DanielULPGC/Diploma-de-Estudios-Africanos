@@ -182,7 +182,7 @@ function vistaInicio() {
   estado.vista = "inicio"; estado.sel = null; if (museo) museo.marcar(null); pintarIndice();
   const n = contarMontadas();
   poner(ficha,
-    cabecera("Comisariado en prácticas", "Las vitrinas están vacías", el("p", { class: "sub" }, "Los primeros tres millones de años de la cultura humana, en quince salas")),
+    cabecera("Comisariado en prácticas", "Las vitrinas están vacías", el("p", { class: "sub" }, "Los primeros tres millones de años de la cultura humana, en quince salas"), S.creditos.autoria ? el("p", { class: "autoria" }, S.creditos.autoria) : null),
     DOCENTE ? el("p", { class: "docente" }, "Modo docente: vitrinas abiertas y soluciones visibles") : null,
     el("div", { class: "texto" },
       el("p", {}, "Las cajas de la exposición han llegado, pero las vitrinas están vacías. Su tarea, como comisario o comisaria en prácticas, es montar las quince salas: leer cada sala, comprender su idea central y superar sus retos. Cada vitrina se ilumina cuando la sala queda montada."),
@@ -339,6 +339,7 @@ function vistaBibliografia() {
   poner(ficha,
     cabecera("Fuentes", "Bibliografía y créditos", el("p", { class: "sub" }, `${lista.length} referencias citadas en las salas, las fichas y los gabinetes`)),
     el("section", { class: "seccion" }, el("h3", {}, "Créditos"),
+      S.creditos.autoria ? el("p", { class: "texto" }, el("strong", {}, S.creditos.autoria)) : null,
       el("p", { class: "texto" }, S.creditos.linea),
       el("p", { class: "texto" }, S.creditos.novedades),
       el("p", { class: "texto" }, "Fotografías de Wikimedia Commons con licencias libres (autoría y licencia en cada pie). Cartografía: Natural Earth (dominio público).")),
